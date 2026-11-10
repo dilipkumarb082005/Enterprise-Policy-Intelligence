@@ -1,0 +1,50 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Model files and caches
+models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+.cache/
+huggingface_cache/
+
+# Vector database and generated data
+vector_db/
+logs/
+*.log
+
+# Private documents and generated files
+data/raw_documents/
+data/processed_documents/
+data/evaluation/
+evaluation/results/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated evaluation reports and backups
+Enterprise_Policy_Evaluation_Submission.zip
+evaluation_60_auto_report*.xlsx
+evaluation_60_results.json
+evaluation_remaining_review.txt
+evaluation_summary.txt
+vector_db_backup/
+
+# Backup files
+*.bak

@@ -1,0 +1,9 @@
+﻿fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pypdf
+sentence-transformers
+chromadb
+transformers
+python-dotenv
